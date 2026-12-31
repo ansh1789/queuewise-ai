@@ -12,11 +12,6 @@ QueueWise AI is a full-stack **MERN + Socket.IO + Google Gemini AI** platform de
 
 > **Note:** The backend runs on Render's free tier, so if it has been idle for 15+ minutes, the very first request may take **~30–50 seconds** to wake up. Once awake, all real-time features respond instantly.
 
-### Demo Accounts (Password for all: `Password123!`)
-- **Customer:** `ananya@example.com` or `vikram@example.com`
-- **Staff:** `priya.staff@queuewise.ai`, `rohan.staff@queuewise.ai`, `neha.staff@queuewise.ai`
-- **Admin:** `admin@queuewise.ai`
-
 ---
 
 ## Key Features
@@ -150,15 +145,7 @@ cd server
 npm run seed
 ```
 
-#### Seeded demo accounts (Password for all: `Password123!`)
-| Role | Email | Assigned Services / Notes |
-| --- | --- | --- |
-| **ADMIN** | `admin@queuewise.ai` | Full system access |
-| **STAFF** | `priya.staff@queuewise.ai` | General Consultation, Customer Support |
-| **STAFF** | `rohan.staff@queuewise.ai` | Document Verification, Banking Services |
-| **STAFF** | `neha.staff@queuewise.ai` | Banking Services, College Administration, Customer Support |
-| **CUSTOMER** | `ananya@example.com` | Customer portal |
-| **CUSTOMER** | `vikram@example.com` | Customer portal |
+Running `npm run seed` creates sample services, 14 days of historical analytics data, today's active queues, and local development accounts for each role (printed in your terminal upon completion).
 
 > Public registration (`/register`) always assigns the `CUSTOMER` role. Staff accounts can only be created by an Administrator.
 
