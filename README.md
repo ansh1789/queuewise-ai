@@ -4,6 +4,21 @@ QueueWise AI is a full-stack **MERN + Socket.IO + Google Gemini AI** platform de
 
 ---
 
+## Live Demo
+
+- **Frontend (Live App):** [https://queuewise-ai-six.vercel.app](https://queuewise-ai-six.vercel.app)
+- **Backend API (Health Check):** [https://queuewise-ai-ajq4.onrender.com/api/health](https://queuewise-ai-ajq4.onrender.com/api/health)
+- **Hosted Stack:** Vercel (Frontend) + Render (Backend & Socket.IO) + MongoDB Atlas (Database) + Google Gemini API (`gemini-3.5-flash-lite`)
+
+> **Note:** The backend runs on Render's free tier, so if it has been idle for 15+ minutes, the very first request may take **~30–50 seconds** to wake up. Once awake, all real-time features respond instantly.
+
+### Demo Accounts (Password for all: `Password123!`)
+- **Customer:** `ananya@example.com` or `vikram@example.com`
+- **Staff:** `priya.staff@queuewise.ai`, `rohan.staff@queuewise.ai`, `neha.staff@queuewise.ai`
+- **Admin:** `admin@queuewise.ai`
+
+---
+
 ## Key Features
 
 - **Role-Based Access Control (RBAC)**: Separate dashboards and API permissions for **Customer**, **Staff**, and **Administrator** accounts.
